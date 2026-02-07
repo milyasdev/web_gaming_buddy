@@ -1,0 +1,63 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "Roblox Adventure",
+      "slug": "roblox-adventure",
+      "description": "Masuki dunia virtual Roblox dan temukan berbagai petualangan seru. Mainkan dengan teman-temanmu!",
+      "long_description": "Roblox adalah platform game online di mana pemain dapat membuat dan bermain di dunia virtual yang dibuat oleh pengguna lain. Dengan berbagai jenis game mulai dari petualangan, simulasi, hingga role-playing.",
+      "price": 25000,
+      "original_price": 35000,
+      "category": "Adventure",
+      "subcategory": ["Multiplayer", "Sandbox", "Virtual World"],
+      "rating": 4.8,
+      "review_count": 12500,
+      "players": "1M+",
+      "age_rating": "9+",
+      "developer": "Roblox Corporation",
+      "release_date": "2006-09-01",
+      "platforms": ["Windows", "Mac", "iOS", "Android", "Xbox"],
+      "features": ["Multiplayer", "Customization", "User-Generated Content", "Cross-Platform"],
+      "images": {
+        "thumbnail": "assets/images/game-thumbnails/roblox.jpg",
+        "banner": "assets/images/game-banners/roblox-banner.jpg",
+        "screenshots": [
+          "assets/images/screenshots/roblox-1.jpg",
+          "assets/images/screenshots/roblox-2.jpg",
+          "assets/images/screenshots/roblox-3.jpg"
+        ]
+      },
+      "system_requirements": {
+        "minimum": {
+          "os": "Windows 7",
+          "processor": "1.6 GHz",
+          "memory": "1 GB RAM",
+          "graphics": "DirectX 9",
+          "storage": "20 MB"
+        }
+      },
+      "tags": ["adventure", "multiplayer", "sandbox", "kids", "creative"]
+    },
+    {
+      "id": 2,
+      "title": "Minecraft Build",
+      "slug": "minecraft-build",
+      "description": "Bangun dunia kreatifmu sendiri dengan blok-blok yang tersedia.",
+      "long_description": "Minecraft adalah game sandbox yang memungkinkan pemain untuk membangun dan menjelajahi dunia yang terbuat dari blok. Tersedia mode kreatif dan survival.",
+      "price": 45000,
+      "category": "Sandbox",
+      "rating": 4.9,
+      "players": "500K+",
+      "image": "assets/images/minecraft.jpg"
+    }
+  ],
+  "categories": [
+    {"id": 1, "name": "Adventure", "icon": "fas fa-mountain"},
+    {"id": 2, "name": "Action", "icon": "fas fa-fist-raised"},
+    {"id": 3, "name": "Casual", "icon": "fas fa-gamepad"},
+    {"id": 4, "name": "Racing", "icon": "fas fa-flag-checkered"},
+    {"id": 5, "name": "Puzzle", "icon": "fas fa-puzzle-piece"},
+    {"id": 6, "name": "Simulation", "icon": "fas fa-car"},
+    {"id": 7, "name": "Sports", "icon": "fas fa-basketball-ball"}
+  ]
+}
